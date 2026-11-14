@@ -1,3 +1,4 @@
+{% raw -%}
 # Repository Instructions
 
 ## Product
@@ -156,3 +157,4 @@ A task is complete when:
 - New collections are listed in `requirements.yml`.
 
 If `molecule test` cannot run (e.g. no Docker or Podman), run both linters and report the task as **untested**, never as complete.
+{%- endraw %}
